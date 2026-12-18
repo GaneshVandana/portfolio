@@ -9,9 +9,9 @@ const siteUrl =
     : "https://ganesh-portfolio.vercel.app");
 
 const pageTitle =
-  "Venkata Sai Ganesh Vandana | Backend Developer (Python & FastAPI)";
+  "Venkata Sai Ganesh Vandana (Vandana Ganesh) | Backend Developer";
 const pageDescription =
-  "Portfolio of Venkata Sai Ganesh Vandana (Ganesh Vandana) — Backend Developer specializing in Python, FastAPI, multi-tenant payment SDKs, Polars reconciliation pipelines, and transit ticketing systems.";
+  "Portfolio of Venkata Sai Ganesh Vandana (Vandana Venkata Sai Ganesh / Ganesh Vandana) — Python & FastAPI Backend Developer building payment SDKs and transit APIs.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -19,8 +19,12 @@ export const metadata: Metadata = {
   description: pageDescription,
   keywords: [
     "Venkata Sai Ganesh Vandana",
+    "Vandana Venkata Sai Ganesh",
     "Ganesh Vandana",
+    "Vandana Ganesh",
     "Venkata Sai Ganesh",
+    "Ganesh Vandana Backend Developer",
+    "Vandana Ganesh Portfolio",
     "Backend Developer",
     "Python Developer",
     "FastAPI Developer",
@@ -89,7 +93,13 @@ const structuredData = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: "Venkata Sai Ganesh Vandana",
-      alternateName: ["Ganesh Vandana", "Venkata Sai Ganesh", "Ganesh"],
+      alternateName: [
+        "Vandana Venkata Sai Ganesh",
+        "Ganesh Vandana",
+        "Vandana Ganesh",
+        "Venkata Sai Ganesh",
+        "Ganesh",
+      ],
       givenName: "Venkata Sai Ganesh",
       familyName: "Vandana",
       jobTitle: "Software Developer — Python & FastAPI Backend Engineer",

@@ -266,13 +266,16 @@ export default function PortfolioClient() {
           <div>
             <h3>Venkata Sai Ganesh Vandana</h3>
             <p>
-              I have over a year and a half of experience designing and
-              operating production Python and FastAPI backends across PostgreSQL,
-              MySQL, and Redis. My work spans multi-tenant payment gateways,
-              webhook recovery, high-throughput reconciliation pipelines, AFC
-              failover, security hardening, and real-time kiosk telemetry,
-              alongside Next.js admin dashboards and automated testing with
-              Pytest, Selenium, and Appium.
+              Also known as <strong>Vandana Venkata Sai Ganesh</strong> (
+              <strong>Ganesh Vandana</strong> /{" "}
+              <strong>Vandana Ganesh</strong>), I have over a year and a half
+              of experience designing and operating production Python and
+              FastAPI backends across PostgreSQL, MySQL, and Redis. My work
+              spans multi-tenant payment gateways, webhook recovery,
+              high-throughput reconciliation pipelines, AFC failover, security
+              hardening, and real-time kiosk telemetry, alongside Next.js admin
+              dashboards and automated testing with Pytest, Selenium, and
+              Appium.
             </p>
           </div>
         </section>
