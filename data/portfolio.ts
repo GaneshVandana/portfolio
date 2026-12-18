@@ -10,13 +10,19 @@ export const skills = [
   "Redis",
   "SQLAlchemy",
   "Polars",
-  "Pytest",
+  "Docker",
   "AWS ECS",
   "AWS S3 & KMS",
+  "AWS Secrets Manager",
   "Next.js",
   "JavaScript",
   "HTML",
   "CSS",
+  "Pytest",
+  "Selenium",
+  "Appium",
+  "Unit Testing",
+  "Load Testing",
 ];
 
 export const responsibilities = [

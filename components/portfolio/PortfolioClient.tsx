@@ -270,7 +270,9 @@ export default function PortfolioClient() {
               operating production Python and FastAPI backends across PostgreSQL,
               MySQL, and Redis. My work spans multi-tenant payment gateways,
               webhook recovery, high-throughput reconciliation pipelines, AFC
-              failover, security hardening, and real-time kiosk telemetry.
+              failover, security hardening, and real-time kiosk telemetry,
+              alongside Next.js admin dashboards and automated testing with
+              Pytest, Selenium, and Appium.
             </p>
           </div>
         </section>
