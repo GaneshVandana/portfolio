@@ -38,9 +38,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
-    : undefined,
+  verification: {
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+      "mHcoPE4OZgJs8kPKBVTAHWoL272dmVp041EiMdtXMW8",
+  },
   openGraph: {
     title: pageTitle,
     description: pageDescription,
