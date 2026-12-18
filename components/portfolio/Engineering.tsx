@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useRef } from "react";
 import { useInView } from "motion/react";
@@ -21,9 +21,15 @@ import {
   siPostgresql,
   siMysql,
   siRedis,
-  siAmazonwebservices,
+  siAmazonecs,
+  siAmazons3,
   siSqlalchemy,
   siPytest,
+  siPolars,
+  siNextdotjs,
+  siJavascript,
+  siHtml5,
+  siCss3,
 } from "simple-icons";
 import { responsibilities, skills } from "@/data/portfolio";
 
@@ -33,9 +39,15 @@ const logos: Record<string, { path: string }> = {
   PostgreSQL: siPostgresql,
   MySQL: siMysql,
   Redis: siRedis,
-  "AWS EC2": siAmazonwebservices,
+  "AWS ECS": siAmazonecs,
+  "AWS S3 & KMS": siAmazons3,
   SQLAlchemy: siSqlalchemy,
+  Polars: siPolars,
   Pytest: siPytest,
+  "Next.js": siNextdotjs,
+  JavaScript: siJavascript,
+  HTML: siHtml5,
+  CSS: siCss3,
 };
 
 const diagrams = [

@@ -22,7 +22,7 @@ import {
 import type { Project } from "@/data/portfolio";
 const icons: Record<string, (typeof Monitor)[]> = {
   // temple: [Monitor, ListChecks, Fingerprint, CreditCard, BarChart3],
-  apsrtc: [Server, Fingerprint, CreditCard, Webhook, Workflow],
+  payment_sdk: [Server, Fingerprint, CreditCard, Webhook, Workflow],
   metro_recon: [ListChecks, Cloud, Layers, Database, BarChart3],
   dtvm: [Monitor, QrCode, RefreshCw, Radio, Ticket],
   tsavaari: [CreditCard, CircleCheck, Globe, Webhook, Database],

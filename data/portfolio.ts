@@ -9,8 +9,14 @@ export const skills = [
   "MySQL",
   "Redis",
   "SQLAlchemy",
-  "AWS EC2",
+  "Polars",
   "Pytest",
+  "AWS ECS",
+  "AWS S3 & KMS",
+  "Next.js",
+  "JavaScript",
+  "HTML",
+  "CSS",
 ];
 
 export const responsibilities = [
@@ -27,10 +33,10 @@ export const responsibilities = [
     technologies: ["PayU", "Cashfree", "Paytm", "Polars", "Webhooks"],
   },
   {
-    title: "Data Scale, Security & Observability",
+    title: "Data Scale, Cloud & Security",
     summary:
-      "Engineered a Redis-locked dual-table archival pipeline across 13 MySQL tables, PostgreSQL COPY bulk streaming, and daily revenue rollups. Hardened services with per-session payload encryption, log masking, RBAC, OpenTelemetry tracing, and kernel TCP_INFO/PCAP AFC wire-evidence capture.",
-    technologies: ["MySQL", "PostgreSQL", "S3 KMS", "OpenTelemetry", "VAPT"],
+      "Engineered a Redis-locked dual-table archival pipeline across 13 MySQL tables, PostgreSQL COPY bulk streaming, and daily revenue rollups. Deployed services on AWS ECS with S3, KMS, Secrets Manager, and CloudWatch alongside Next.js admin dashboards, per-session encryption, RBAC, and OpenTelemetry tracing.",
+    technologies: ["AWS ECS", "S3 & KMS", "Secrets Manager", "Next.js", "PostgreSQL"],
   },
 ];
 
@@ -58,8 +64,8 @@ export const projects = [
   },
   */
   {
-    id: "apsrtc",
-    name: "APSRTC Payment SDK Backend",
+    id: "payment_sdk",
+    name: "Payment SDK Backend",
     dates: "Oct 2026 – Present",
     role: "Multi-tenant payments & isolated credential vault",
     description:
